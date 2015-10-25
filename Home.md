@@ -98,6 +98,7 @@ TBD
         </td>
     </tr>
 </table>
+(*) - Required Field
 
 ## Notes
 * Spark on YARN and Mesos are not supported yet.
