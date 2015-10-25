@@ -4,8 +4,8 @@ This Jenkins plugin enables you to deploy Apache Spark Applications to Spark Sta
 
 <table width="200%">
  <tr>
-   <td width="50%"><img style="float: right;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/jenkins.png"></td>
-   <td width="50%"><img style="float: left;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/spark.png"></td> 
+   <td width="50%" align="left"><img style="float: left;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/spark.png"></td>
+   <td width="50%" align="right"><img style="float: right;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/jenkins.png"></td> 
  </tr>
 </table>
 <!--
