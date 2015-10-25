@@ -12,7 +12,7 @@ This Jenkins plugin enables you to deploy Spark Applications to Spark Standalone
 TBD
 
 ## Screenshots
-TBD
+![Options](http://yohanliyanage.github.io/jenkins-spark-deploy/spark-deploy-options.png)
 
 ## Notes
 * Spark on YARN and Mesos are not supported yet.
