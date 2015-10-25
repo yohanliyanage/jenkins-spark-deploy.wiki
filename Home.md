@@ -2,7 +2,7 @@
 
 This Jenkins plugin enables you to deploy Apache Spark Applications to Spark Standalone clusters as a post build action. Keeps track of previous deployments and you can use the 'kill' feature to kill the previous submission before deploying a new version of your application.
 
-<table width="100%">
+<table width="200%">
  <tr>
    <td width="50%"><img style="float: right;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/jenkins.png"></td>
    <td width="50%"><img style="float: left;" src="http://yohanliyanage.github.io/jenkins-spark-deploy/spark.png"></td> 
